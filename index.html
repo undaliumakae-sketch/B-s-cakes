@@ -1,0 +1,43 @@
+<div class="image-gallery">
+  <div class="image-card">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHaVDYVl4w3NPHBCBYc09fYWbDodhYWK2MyzhdrQOcgbfehKQpyZoXqHGM4PQ97ObvnRAlBL-cd05ZZuQpg0KFTHKaJFqRjIBJ47faJsnRXGDNKl9fsw85uV5L2abT_Li62nyRx=s202-w152-h202-p-k-no" 
+         alt="EWR Cakes image 1">
+  </div>
+
+  <div class="image-card">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHaVDYVl4w3NPHBCBYc09fYWbDodhYWK2MyzhdrQOcgbfehKQpyZoXqHGM4PQ97ObvnRAlBL-cd05ZZuQpg0KFTHKaJFqRjIBJ47faJsnRXGDNKl9fsw85uV5L2abT_Li62nyRx=s202-w152-h202-p-k-no" 
+         alt="EWR Cakes image 2">
+  </div>
+</div>
+
+<style>
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.image-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.image-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .image-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
